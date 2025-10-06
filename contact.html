@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cuore Mio - Contact Us</title>
+
+    <!-- Dynalight font -->
+    <link href="https://fonts.googleapis.com/css?family=Dynalight&display=swap" rel="stylesheet" />
+
+    <!-- PyScript -->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.5.1/core.css" />
+    <script defer src="https://pyscript.net/releases/2024.5.1/core.js"></script>
+
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            font-family: 'Times New Roman', Times, serif;
+            background-image: url('https://wallpapers.com/images/featured/italian-background-i2elr72r1d2plrld.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            min-height: 100vh;
+        }
+        h1 {
+            text-align: center;
+            font-family: 'Dynalight', cursive;
+            font-size: 60px;
+            color: #222;
+            margin-bottom: 10px;
+            padding-top: 30px;
+        }
+        nav {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        nav a {
+            text-decoration: none;
+            background-color: rgba(0,0,0,0.8);
+            color: white;
+            padding: 12px 25px;
+            margin: 0 10px;
+            border-radius: 12px;
+            font-size: 18px;
+            transition: background-color 0.3s;
+            display: inline-block;
+        }
+        nav a:hover {
+            background-color: #b8860b;
+        }
+        .form-section {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 500px;
+            margin: 0 auto 20px auto;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        input[type="text"], input[type="email"], textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        button {
+            display: block;
+            margin: 0 auto;
+            background-color: #222;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #b8860b;
+        }
+        .message {
+            max-width: 500px;
+            margin: 20px auto;
+            background-color: rgba(249,249,249,0.9);
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Cuore Mio</h1>
+
+    <nav>
+        <a href="index.html">🏠 Home</a>
+        <a href="order.html">🍝 Order</a>
+        <a href="contact.html">📞 Contact</a>
+    </nav>
+
+    <div class="form-section" id="contact-form">
+        <h2>Contact Us</h2>
+        <label for="contact_name">Full Name:</label>
+        <input type="text" id="contact_name" placeholder="Enter your full name" />
+
+        <label for="contact_email">Email Address:</label>
+        <input type="email" id="contact_email" placeholder="Enter your email" />
+
+        <label for="contact_message">Message:</label>
+        <textarea id="contact_message" placeholder="Write your message"></textarea>
+
+        <button id="submit-contact" py-click="send_message">Send Message</button>
+    </div>
+
+    <div class="message" id="contact-response">Your message will appear here.</div>
+
+    <py-script src="main.py"></py-script>
+</body>
+</html>
